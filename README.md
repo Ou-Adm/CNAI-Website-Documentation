@@ -6,9 +6,7 @@ Accessible en ligne via [gaog.pythonanywhere.com](https://gaog.pythonanywhere.co
 
 ## 🎥 Démonstration Interactive
 
-
-
-
+[![Démonstration Clever Nest AI](https://www.youtube.com/watch?v=VvVmp5sJcpo/maxresdefault.jpg)](https://www.youtube.com/watch?v=VvVmp5sJcpo)
 
 
 ## ✨ Fonctionnalités Principales
