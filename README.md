@@ -18,7 +18,7 @@ Accessible en ligne via [gaog.pythonanywhere.com](https://gaog.pythonanywhere.co
 ## 🛠️ Architecture & Technologies
 * **Hébergement :** PythonAnywhere (Environnement cloud sécurisé)
 * **Frontend :** HTML/CSS/JavaScript (Gestion des animations, événements tactiles et capteurs mobiles)
-* **Backend :** Python *[Ajoute Flask ou Django ici selon ce que tu as utilisé]*
+* **Backend :** Python *Django*
 
 ## 🚀 Sécurité & Code Source
 Afin de protéger l'intégrité de nos données et la logique interne du serveur, le code source complet de cette application est maintenu dans un dépôt GitHub **privé**. Le déploiement s'effectue directement sur nos instances PythonAnywhere.
@@ -26,8 +26,7 @@ Afin de protéger l'intégrité de nos données et la logique interne du serveur
 Cette page sert de vitrine architecturale et fonctionnelle du projet.
 
 ## 👥 Équipe & Contact
-* **Adam Ouaaziz** - Vice-Président du club CNAI & Développeur
-* *[Ajoute ici d'autres membres de l'équipe si nécessaire]*
+* **Adam Ouaaziz** - Vice-Président du club CNAI & Développeur**
 
 ---
 *Créé par l'équipe CNAI - Explorer les frontières de l'IA et des systèmes embarqués.*
